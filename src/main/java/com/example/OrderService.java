@@ -1,4 +1,4 @@
-
+// Updated to demonstrate automatic CI testing
 package com.example;
 
 public class OrderService {
